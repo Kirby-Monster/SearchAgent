@@ -1,0 +1,9 @@
+__pycache__/
+*.log
+*.ckpt
+*.pt
+*.bin
+.vscode/
+*.tmp
+*.pyc
+.env/
